@@ -1,0 +1,26 @@
+kind: wasmer.io/App.v0
+owner: mahzalenasarita870-bit
+name: grozi-backend
+package: .
+debug: false
+
+env:
+  APP_NAME: "Grozi Backend"
+  APP_ENV: "production"
+  APP_KEY: "base64:R5sIwFBB90DcwrDLxZ6tdvUwVLoxV7MDAugjK0fFAmo="
+  APP_DEBUG: "false"
+  APP_URL: "https://grozi-backend.wasmer.app"
+  LOG_CHANNEL: "stderr"
+  DB_CONNECTION: "mysql"
+  DB_HOST: "gateway01.ap-southeast-1.prod.aws.tidbcloud.com"
+  DB_PORT: "4000"
+  DB_DATABASE: "grozi_db"
+  MYSQL_ATTR_SSL_CA: "/app/storage/certs/isrgrootx1.pem"
+  SESSION_DRIVER: "cookie"
+  CACHE_STORE: "array"
+  QUEUE_CONNECTION: "sync"
+  VIEW_COMPILED_PATH: "/tmp/views"
+  FIREBASE_PROJECT_ID: "grocery-app-4b943"
+  STORE_ORIGIN_CITY_ID: "501"
+  RAJAONGKIR_BASE_URL: "https://rajaongkir.komerce.id/api/v1"
+app_id: da_Ra7IetdUgZQO
